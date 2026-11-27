@@ -24,8 +24,9 @@ import { NextResponse } from "next/server";
  * database, so it stays up even when the other systems are down.
  */
 
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
+/* No `runtime` / `dynamic` segment config here: this project enables
+ * `cacheComponents`, which rejects them. The POST handler reads the
+ * request body and headers, so it stays dynamic on its own. */
 
 const TOLERANCE_SECONDS = 5 * 60;
 
