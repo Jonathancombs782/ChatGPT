@@ -17,6 +17,14 @@ export async function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  /*
+   * OpenAI webhook deliveries carry no user session — let them through
+   * to /api/webhooks/openai, where the route checks the Svix signature.
+   */
+  if (pathname.startsWith("/api/webhooks/openai")) {
+    return NextResponse.next();
+  }
+
   const token = await getToken({
     req: request,
     secret: process.env.AUTH_SECRET,
