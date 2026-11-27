@@ -1,13 +1,37 @@
-Copyright 2024 Vercel, Inc.
+Copyright © 2026 Jonathan Tyler Combs. All rights reserved.
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+Work: ChatGPT — the source code, documentation, and configuration in
+this repository, including the chat application, its routes, and its
+webhook receiver.
 
-    http://www.apache.org/licenses/LICENSE-2.0
+Owner: Jonathan Tyler Combs (JTCombs), sole owner and author of the work.
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+ChatGPT — Ownership and Use License
+
+1. Ownership. Jonathan Tyler Combs owns this work in full: the code, the
+   data, the documentation, the records, and the services it describes.
+   The work is his, under his name, JTCombs.
+
+2. No use without permission. Nobody may use, copy, reproduce, distribute,
+   display, perform, modify, adapt, translate, or build on any part of
+   this work — in whole or in part, for any purpose, including training
+   an AI model — unless Jonathan Tyler Combs has granted permission in
+   writing. Reading the work does not grant a right to use it.
+
+3. Access is granted, not taken. Access to the work is granted by the
+   owner, case by case, and only for what the grant names. A grant may
+   be revoked at any time, and a revoked grant ends the permission it
+   gave.
+
+4. How to ask. Permission requests go to the owner at
+   jtcombs95@gmail.com. A grant is valid only when it is in writing from
+   the owner, names who it covers, what it covers, and how long it lasts.
+
+5. Attribution. Any use the owner permits must credit Jonathan Tyler
+   Combs and link back to this repository.
+
+6. No warranty. The work is provided as-is, without warranty of any kind,
+   express or implied.
+
+7. Ownership stays put. This license grants no ownership and no right
+   beyond what it names. The owner's rights remain his, in full.
