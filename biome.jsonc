@@ -36,9 +36,6 @@
         "noNestedTernary": "off",
         "useConsistentTypeDefinitions": "off"
       },
-      "nursery": {
-        "useSortedClasses": "off"
-      },
       "complexity": {
         "noExcessiveCognitiveComplexity": "off",
         "useSimplifiedLogicExpression": "off"
