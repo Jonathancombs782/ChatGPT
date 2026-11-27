@@ -69,3 +69,7 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+## Licensing
+
+The underlying Vercel AI chatbot template is licensed under the Apache License, Version 2.0 (Copyright 2024 Vercel, Inc.) — see [LICENSE](LICENSE). Jonathan Tyler Combs' additions and modifications, including the OpenAI webhook receiver, are licensed under the JTCombs Ownership and Use License — see [LICENSE-JTCOMBS.md](LICENSE-JTCOMBS.md).
